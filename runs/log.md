@@ -58,3 +58,5 @@
 - 2026-12-02 14:00 ET | kaicenat | ClipUp GTA VI Logo | Kai Cenat never checked his mirror | tw_744321469
 - 2026-12-02 16:00 ET | xqc | ClipUp GTA VI Logo | xQc bet it all on one spin | tw_3797903810
 - 2026-12-02 18:00 ET | kaicenat | Kai Cenat $10K GTA 6 pool | Kai Cenat walked into total GTA 6 chaos | tw_930318459
+- 2026-12-02 20:00 ET | darealboeshi | Boeshi GTA 6 Clipping | How did Boeshi flip this supercar?? | tw_3140454543
+- 2026-12-02 22:00 ET | darealboeshi | Boeshi GTA 6 Clipping | What just killed Boeshi in GTA 6?? | tw_891062519
