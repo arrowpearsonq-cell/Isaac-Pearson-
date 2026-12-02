@@ -53,3 +53,4 @@
 - 2026-11-28 14:00 ET | kaicenat | Kai Cenat $10K GTA 6 pool | Kai Cenat let chat plan his heist | tw_2228902002
 - 2026-11-28 16:00 ET | ishowspeed | ClipUp GTA VI Logo | IShowSpeed just reached GTA 6's ending | tw_1339858261
 - 2026-11-28 18:00 ET | ishowspeed | ClipUp GTA VI Logo | What just attacked IShowSpeed's diver?? | tw_3147150812
+- 2026-12-01 22:00 ET | ohnePixel | ClipUp GTA VI Logo | ohnePixel wrecks his GTA 6 car | tw_545909273
