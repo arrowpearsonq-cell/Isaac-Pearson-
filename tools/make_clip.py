@@ -113,6 +113,15 @@ def caption_png(text, highlight, path):
     img.save(path)
 
 
+import re as _re
+_BAD = _re.compile(r"\b(f+u+c+k\w*|sh+i+t\w*|bitch\w*|ass(hole)?s?|damn\w*|dick\w*|motherf\w*|n+i+g+\w*|hell)\b", _re.I)
+
+
+def clean(txt):
+    """Mask swears in burned-in captions (keeps clips platform-safe)."""
+    return _BAD.sub(lambda m: m.group(0)[0] + "*" * (len(m.group(0)) - 1), txt)
+
+
 def build_captions(spec, segs, tmp):
     """captions: [[src_start, src_end, "two words"], ...] in SOURCE seconds.
     Maps them onto the cut timeline. Returns [(png, out_start, out_end)]."""
@@ -136,7 +145,7 @@ def build_captions(spec, segs, tmp):
                 continue
             hl = len(txt.split()) - 1 if spec.get("highlight_last", True) else -1
             p = os.path.join(tmp, f"cap{idx}.png")
-            caption_png(txt, hl, p)
+            caption_png(clean(txt), hl, p)
             out.append((p, offset + s - a, offset + e - a))
             idx += 1
         offset += b - a
