@@ -54,3 +54,7 @@
 - 2026-11-28 16:00 ET | ishowspeed | ClipUp GTA VI Logo | IShowSpeed just reached GTA 6's ending | tw_1339858261
 - 2026-11-28 18:00 ET | ishowspeed | ClipUp GTA VI Logo | What just attacked IShowSpeed's diver?? | tw_3147150812
 - 2026-12-01 22:00 ET | ohnePixel | ClipUp GTA VI Logo | ohnePixel wrecks his GTA 6 car | tw_545909273
+- 2026-12-02 12:00 ET | ishowspeed | ClipUp GTA VI Logo | IShowSpeed never saw this alligator coming | tw_396289755
+- 2026-12-02 14:00 ET | kaicenat | ClipUp GTA VI Logo | Kai Cenat never checked his mirror | tw_744321469
+- 2026-12-02 16:00 ET | xqc | ClipUp GTA VI Logo | xQc bet it all on one spin | tw_3797903810
+- 2026-12-02 18:00 ET | kaicenat | Kai Cenat $10K GTA 6 pool | Kai Cenat walked into total GTA 6 chaos | tw_930318459
