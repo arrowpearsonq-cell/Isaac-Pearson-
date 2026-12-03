@@ -8,3 +8,6 @@ HOLD | Lauren Hamden (Reach) | https://contentrewards.com/c/campaigns/dd617572-f
 SKIP | Lysium/Benji Ramos | needs pre-approval of every clip + NoPixel V streams only | https://contentrewards.com/c/campaigns/6d896f33-152f-42a9-92f4-662199228349
 SKIP | DJ Tunez (Clip Ship) | Instagram only, must attach album sounds | https://contentrewards.com/c/campaigns/8a23aeae-4bde-477c-9787-8e7b0ef0f455
 NOTE | "GTA VI Clips/Memes" and "GTA VI x worm" not visible on Discover as of 2026-12-02; dropped from routing
+PENDING-JOIN | GTA 6 x Foltyn (Clipping Hall of Fame) | Foltyn playing GTA 6 (whose streams unspecified; read reference file after Isaac joins) | https://contentrewards.com/c/campaigns/ec9a0d02-4ff0-4d0d-a85f-9b5bcf699388 | $1.50/1K TikTok (min $6, max $400) & YouTube (min $20, max $350; YT budget nearly full) | ~$1.8K left (TikTok ~$1.79K) | accepting clips as of 2026-12-02; route only after Isaac says joined + rules read
+PENDING-JOIN | Dasgasd3m x RUCKUS GTA 6 | https://contentrewards.com/c/campaigns/051002dd-5c46-43d0-a446-43f2957ba3a9 | $2/1K | ~$180 left (fills fast) | rules unread until joined
+LOW | Boeshi GTA 6 Clipping | $174 left as of 2026-12-02 9PM; keep using until it shows full/closed, then stop
