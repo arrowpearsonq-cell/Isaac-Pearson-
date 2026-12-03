@@ -64,3 +64,5 @@
 - 2026-12-03 14:00 ET | ohnePixel | none | ohnePixel, did this getaway actually work? | tw_3822433526
 - 2026-12-03 16:00 ET | kaicenat | none | Kai Cenat, why is this NPC touching him? | tw_2957496535
 - 2026-12-03 18:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, can he keep this supercar alive? | tw_1474252242
+- 2026-12-03 20:00 ET | kaicenat | none | Kai Cenat, can he land this plane? | tw_865345064
+- 2026-12-03 22:00 ET | ohnePixel | none | ohnePixel, did he just fly off the highway? | tw_3015465312
