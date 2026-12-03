@@ -6,12 +6,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: pip install -q yt-dlp
-      - name: list Foltyn videos
+      - name: GTA videos among the last 60
         run: |
-          yt-dlp --flat-playlist --playlist-end 8 --print "%(id)s | %(title)s | %(duration)s | %(upload_date)s" "https://www.youtube.com/@FoltynFamily/videos" 2>&1 | tail -15
+          yt-dlp --flat-playlist --playlist-end 60 --print "%(id)s | %(title)s | %(duration)s" "https://www.youtube.com/@FoltynFamily/videos" 2>&1 | grep -i -E "gta|vice|grand theft" | head -20
+          echo "--- shorts/streams tab"
+          yt-dlp --flat-playlist --playlist-end 30 --print "%(id)s | %(title)s | %(duration)s" "https://www.youtube.com/@FoltynFamily/streams" 2>&1 | grep -i -E "gta|vice" | head -10
       - name: try download a small piece
         run: |
-          ID=$(yt-dlp --flat-playlist --playlist-end 1 --print "%(id)s" "https://www.youtube.com/@FoltynFamily/videos" 2>/dev/null | head -1)
-          echo "newest id: $ID"
-          yt-dlp -f "bv*[height<=720]+ba/b[height<=720]" --download-sections "*0:00-0:20" -o probe.%(ext)s "https://www.youtube.com/watch?v=$ID" 2>&1 | tail -8
-          ls -la probe.* 2>&1 | head
+          ID=$(yt-dlp --flat-playlist --playlist-end 60 --print "%(id)s | %(title)s" "https://www.youtube.com/@FoltynFamily/videos" 2>/dev/null | grep -i -E "gta" | head -1 | cut -d' ' -f1)
+          echo "id: $ID"
+          [ -n "$ID" ] && yt-dlp -f "bv*[height<=720]+ba/b[height<=720]" --download-sections "*0:00-0:20" -o 'probe.%(ext)s' "https://www.youtube.com/watch?v=$ID" 2>&1 | tail -6
+          ls -la probe.* 2>&1 | head -3
