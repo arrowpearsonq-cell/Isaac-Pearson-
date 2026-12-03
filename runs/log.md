@@ -60,3 +60,7 @@
 - 2026-12-02 18:00 ET | kaicenat | Kai Cenat $10K GTA 6 pool | Kai Cenat walked into total GTA 6 chaos | tw_930318459
 - 2026-12-02 20:00 ET | darealboeshi | Boeshi GTA 6 Clipping | How did Boeshi flip this supercar?? | tw_3140454543
 - 2026-12-02 22:00 ET | darealboeshi | Boeshi GTA 6 Clipping | What just killed Boeshi in GTA 6?? | tw_891062519
+- 2026-12-03 12:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, how did he miss this ladder? | tw_5989463
+- 2026-12-03 14:00 ET | ohnePixel | none | ohnePixel, did this getaway actually work? | tw_3822433526
+- 2026-12-03 16:00 ET | kaicenat | none | Kai Cenat, why is this NPC touching him? | tw_2957496535
+- 2026-12-03 18:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, can he keep this supercar alive? | tw_1474252242
