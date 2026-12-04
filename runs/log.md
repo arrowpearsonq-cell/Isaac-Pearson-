@@ -66,3 +66,5 @@
 - 2026-12-03 18:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, can he keep this supercar alive? | tw_1474252242
 - 2026-12-03 20:00 ET | kaicenat | none | Kai Cenat, can he land this plane? | tw_865345064
 - 2026-12-03 22:00 ET | ohnePixel | none | ohnePixel, did he just fly off the highway? | tw_3015465312
+- 2026-12-04 12:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, can he steal this boat? | tw_1909220474
+- 2026-12-04 14:00 ET | ishowspeed | none | IShowSpeed, what just happened to Lucia? | tw_2900979287
