@@ -68,3 +68,5 @@
 - 2026-12-03 22:00 ET | ohnePixel | none | ohnePixel, did he just fly off the highway? | tw_3015465312
 - 2026-12-04 12:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, can he steal this boat? | tw_1909220474
 - 2026-12-04 14:00 ET | ishowspeed | none | IShowSpeed, what just happened to Lucia? | tw_2900979287
+- 2026-12-04 20:00 ET | ishowspeed | none | IShowSpeed, did GTA 6 just clone you? | tw_4137450953
+- 2026-12-04 22:00 ET | kaicenat | none | Kai Cenat, will he survive this ride? | tw_3492581410
