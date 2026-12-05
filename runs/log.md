@@ -74,3 +74,5 @@
 - 2026-12-05 14:00 ET | ohnePixel | none | ohnePixel, is that even a car anymore? | tw_1484997971
 - 2026-12-05 16:00 ET | kaicenat | none | Kai Cenat, can he reach that yacht? | tw_1729613564
 - 2026-12-05 18:00 ET | ohnePixel | none | ohnePixel, what happens if he lets go? | tw_3008861458
+- 2026-12-05 20:00 ET | ohnePixel | none | ohnePixel, will this truck jump work? | tw_2389576237
+- 2026-12-05 22:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, how did she go flying? | tw_1528371482
