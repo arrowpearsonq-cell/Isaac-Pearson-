@@ -1,0 +1,1 @@
+- 2026-12-05: Instagram Trial Reels (Dec 2-4 2PM/8PM slots, Metricool views ~123/0/118/141, avg ~96) did not beat normal Reels (mostly 120-210) - Trial Reels dropped; post every IG copy as a normal REEL.

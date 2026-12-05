@@ -70,3 +70,7 @@
 - 2026-12-04 14:00 ET | ishowspeed | none | IShowSpeed, what just happened to Lucia? | tw_2900979287
 - 2026-12-04 20:00 ET | ishowspeed | none | IShowSpeed, did GTA 6 just clone you? | tw_4137450953
 - 2026-12-04 22:00 ET | kaicenat | none | Kai Cenat, will he survive this ride? | tw_3492581410
+- 2026-12-05 12:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, why is he riding that here? | tw_2953490904
+- 2026-12-05 14:00 ET | ohnePixel | none | ohnePixel, is that even a car anymore? | tw_1484997971
+- 2026-12-05 16:00 ET | kaicenat | none | Kai Cenat, can he reach that yacht? | tw_1729613564
+- 2026-12-05 18:00 ET | ohnePixel | none | ohnePixel, what happens if he lets go? | tw_3008861458
