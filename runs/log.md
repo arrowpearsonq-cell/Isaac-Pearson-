@@ -80,3 +80,4 @@
 - 2026-12-06 14:00 ET | ishowspeed | none | IShowSpeed, what just exploded on that balcony? | tw_3544082354
 - 2026-12-06 16:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, what happened to this car? | tw_1529394823
 - 2026-12-06 18:00 ET | ishowspeed | none | IShowSpeed, why is he copying everything? | tw_1896359184
+- 2026-12-06 22:00 ET | ishowspeed | none | IShowSpeed, can he survive this shootout? | tw_3157012975
