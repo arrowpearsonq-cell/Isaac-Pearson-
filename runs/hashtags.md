@@ -11,3 +11,4 @@
 - 2026-12-03 | #gta6 #gtavi #gta6gameplay #vicecity (+ #fyp always)
 - 2026-12-04 | #gta6 #gtavi #gta6gameplay #vicecity (+ #fyp always)
 - 2026-12-05 | #gta6 #gtavi #gta6gameplay #vicecity (+ #fyp always)
+- 2026-12-06 | #gta6 #gtavi #gta6gameplay #vicecity (+ #fyp always)
