@@ -76,3 +76,7 @@
 - 2026-12-05 18:00 ET | ohnePixel | none | ohnePixel, what happens if he lets go? | tw_3008861458
 - 2026-12-05 20:00 ET | ohnePixel | none | ohnePixel, will this truck jump work? | tw_2389576237
 - 2026-12-05 22:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, how did she go flying? | tw_1528371482
+- 2026-12-06 12:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, why is he so stressed? | tw_1186766612
+- 2026-12-06 14:00 ET | ishowspeed | none | IShowSpeed, what just exploded on that balcony? | tw_3544082354
+- 2026-12-06 16:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, what happened to this car? | tw_1529394823
+- 2026-12-06 18:00 ET | ishowspeed | none | IShowSpeed, why is he copying everything? | tw_1896359184
