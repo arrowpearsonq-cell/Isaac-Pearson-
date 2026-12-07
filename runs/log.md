@@ -81,3 +81,7 @@
 - 2026-12-06 16:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, what happened to this car? | tw_1529394823
 - 2026-12-06 18:00 ET | ishowspeed | none | IShowSpeed, why is he copying everything? | tw_1896359184
 - 2026-12-06 22:00 ET | ishowspeed | none | IShowSpeed, can he survive this shootout? | tw_3157012975
+- 2026-12-07 12:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, how did he escape this cop? | tw_4001152670
+- 2026-12-07 14:00 ET | ishowspeed | none | IShowSpeed, can he defend this cargo? | tw_3092339651
+- 2026-12-07 16:00 ET | ishowspeed | none | IShowSpeed, can he swim past the cops? | tw_1767831504
+- 2026-12-07 18:00 ET | kaicenat | none | Kai Cenat, can he survive this ending? | tw_576584322
