@@ -89,3 +89,5 @@
 - 2026-12-08 14:00 ET | xqc | none | xQc, can he talk past this cop? | tw_517213107
 - 2026-12-08 16:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, will this ambulance ever blow up? | tw_4152416402
 - 2026-12-08 18:00 ET | ohnePixel | none | ohnePixel, can he survive this bike ride? | tw_3290914457
+- 2026-12-08 20:00 ET | ohnePixel | none | ohnePixel, where is this crash taking him? | tw_1588132003
+- 2026-12-08 22:00 ET | kaicenat | none | Kai Cenat, can he save this landing? | tw_3603634403
