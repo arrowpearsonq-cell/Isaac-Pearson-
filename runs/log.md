@@ -85,3 +85,7 @@
 - 2026-12-07 14:00 ET | ishowspeed | none | IShowSpeed, can he defend this cargo? | tw_3092339651
 - 2026-12-07 16:00 ET | ishowspeed | none | IShowSpeed, can he swim past the cops? | tw_1767831504
 - 2026-12-07 18:00 ET | kaicenat | none | Kai Cenat, can he survive this ending? | tw_576584322
+- 2026-12-08 12:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, where did that cone come from? | tw_3439651475
+- 2026-12-08 14:00 ET | xqc | none | xQc, can he talk past this cop? | tw_517213107
+- 2026-12-08 16:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, will this ambulance ever blow up? | tw_4152416402
+- 2026-12-08 18:00 ET | ohnePixel | none | ohnePixel, can he survive this bike ride? | tw_3290914457
