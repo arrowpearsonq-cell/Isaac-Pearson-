@@ -91,3 +91,7 @@
 - 2026-12-08 18:00 ET | ohnePixel | none | ohnePixel, can he survive this bike ride? | tw_3290914457
 - 2026-12-08 20:00 ET | ohnePixel | none | ohnePixel, where is this crash taking him? | tw_1588132003
 - 2026-12-08 22:00 ET | kaicenat | none | Kai Cenat, can he save this landing? | tw_3603634403
+- 2026-12-09 12:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, why did he swap to a motorcycle? | tw_1989663771
+- 2026-12-09 14:00 ET | ohnePixel | none | ohnePixel, what just freed him from jail? | tw_3543482324
+- 2026-12-09 16:00 ET | ohnePixel | none | ohnePixel, can he unlock the good ending? | tw_758391491
+- 2026-12-09 18:00 ET | ishowspeed | none | IShowSpeed, what did Jason just do? | tw_1817168909
