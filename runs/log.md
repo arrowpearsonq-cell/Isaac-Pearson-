@@ -95,3 +95,5 @@
 - 2026-12-09 14:00 ET | ohnePixel | none | ohnePixel, what just freed him from jail? | tw_3543482324
 - 2026-12-09 16:00 ET | ohnePixel | none | ohnePixel, can he unlock the good ending? | tw_758391491
 - 2026-12-09 18:00 ET | ishowspeed | none | IShowSpeed, what did Jason just do? | tw_1817168909
+- 2026-12-09 20:00 ET | ohnePixel | none | ohnePixel, why can't he focus anymore? | tw_2147184387
+- 2026-12-09 22:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, where did that shark go? | tw_1026643806
