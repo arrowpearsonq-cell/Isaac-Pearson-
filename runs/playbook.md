@@ -1,1 +1,2 @@
 - 2026-12-05: Instagram Trial Reels (Dec 2-4 2PM/8PM slots, Metricool views ~123/0/118/141, avg ~96) did not beat normal Reels (mostly 120-210) - Trial Reels dropped; post every IG copy as a normal REEL.
+- 2026-12-10: NO MORE YOUTUBE (Isaac texted "No all good continue as planned no more YouTube", Dec 10 9:26 AM ET). Schedule GTA clips to tiktok, facebook and instagram only; no youtube provider or youtubeData, and no YouTube-only extras.

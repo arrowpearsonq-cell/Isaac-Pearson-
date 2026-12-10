@@ -100,3 +100,5 @@
 - 2026-12-10 14:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, how did his car do that? | tw_3517769385
 - 2026-12-10 16:00 ET | ishowspeed | none | IShowSpeed, who is breaking him out? | tw_2445001470
 - 2026-12-10 18:00 ET | ishowspeed | none | IShowSpeed, can a scooter outrun cops? | tw_1093316753
+- 2026-12-10 20:00 ET | ishowspeed | none | IShowSpeed, can he survive this last fight? | tw_1059710930
+- 2026-12-10 22:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, did he just leave Lucia behind? | tw_3638145409
