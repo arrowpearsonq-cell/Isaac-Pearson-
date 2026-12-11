@@ -16,3 +16,4 @@
 - 2026-12-08 | trending: yes | ~3 weeks post-launch, no reports of GTA VI leaving Twitch's top 10; Boeshi listed funded in campaigns.md (page not checkable this run); big-name 24h GTA clips thin (xQc low views), 7d ohnePixel crash 4.4K
 - 2026-12-09 | trending: yes | ~3 weeks post-launch, GTA VI still front and center in Twitch's 2026 recap (no sign of leaving top 10); Boeshi listed funded in campaigns.md; 24h big-name GTA clips very thin, used 7d: ohnePixel/Speed/Boeshi
 - 2026-12-10 | trending: yes | ~3 weeks post-launch, no reports of GTA VI leaving Twitch's top 10; Boeshi listed funded in campaigns.md (page not checkable this run); no 24h big-name GTA clips, used 7d: Speed/Boeshi
+- 2026-12-11 | trending: yes | ~3 weeks post-launch, no reports of GTA VI leaving Twitch's top 10; Boeshi/ClipUp not listed on Content Rewards GTA VI page (stay paused); 24h big-name GTA clips thin (Game Awards night), used 7d/30d: ohnePixel/Speed/xQc

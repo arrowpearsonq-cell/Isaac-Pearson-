@@ -102,3 +102,7 @@
 - 2026-12-10 18:00 ET | ishowspeed | none | IShowSpeed, can a scooter outrun cops? | tw_1093316753
 - 2026-12-10 20:00 ET | ishowspeed | none | IShowSpeed, can he survive this last fight? | tw_1059710930
 - 2026-12-10 22:00 ET | darealboeshi | Boeshi GTA 6 Clipping | Boeshi, did he just leave Lucia behind? | tw_3638145409
+- 2026-12-11 12:00 ET | ohnePixel | none | ohnePixel, why can't trucks hurt Lucia? | tw_2893115060
+- 2026-12-11 14:00 ET | ishowspeed | none | IShowSpeed, can he pull this heist? (Part 1) | tw_3914450300
+- 2026-12-11 16:00 ET | ishowspeed | none | IShowSpeed, did the heist work? (Part 2) | tw_3914450300
+- 2026-12-11 18:00 ET | xqc | none | xQc, did he really just steal that? | tw_4181449163
