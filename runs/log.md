@@ -106,3 +106,5 @@
 - 2026-12-11 14:00 ET | ishowspeed | none | IShowSpeed, can he pull this heist? (Part 1) | tw_3914450300
 - 2026-12-11 16:00 ET | ishowspeed | none | IShowSpeed, did the heist work? (Part 2) | tw_3914450300
 - 2026-12-11 18:00 ET | xqc | none | xQc, did he really just steal that? | tw_4181449163
+- 2026-12-11 20:00 ET | ishowspeed | none | IShowSpeed, is this Fast and Furious? | tw_1435785998
+- 2026-12-11 22:00 ET | ohnepixel | none | ohnePixel, can he escape the bank cops? | tw_2763401381
