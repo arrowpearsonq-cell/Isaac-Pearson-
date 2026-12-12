@@ -114,7 +114,7 @@ def caption_png(text, highlight, path):
 
 
 import re as _re
-_BAD = _re.compile(r"\b(f+u+c+k\w*|sh+i+t\w*|bitch\w*|ass(hole)?s?|damn\w*|dick\w*|motherf\w*|n+i+g+\w*|hell)\b", _re.I)
+_BAD = _re.compile(r"\b(f+u+c+k\w*|sh+i+t\w*|bitch\w*|puss(y|ies)|ass(hole)?s?|damn\w*|dick\w*|motherf\w*|n+i+g+\w*|hell)\b", _re.I)
 
 
 def clean(txt):
