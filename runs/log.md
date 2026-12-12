@@ -112,3 +112,5 @@
 - 2026-12-12 14:00 ET | ohnepixel | none | ohnePixel, why are they climbing that? | tw_2535675833
 - 2026-12-12 16:00 ET | ishowspeed | none | IShowSpeed, why is Jason acting like this? | tw_3234431668
 - 2026-12-12 18:00 ET | kaicenat | none | Kai Cenat, what did he just see? | tw_2039611318
+- 2026-12-12 20:00 ET | kaicenat | none | Kai Cenat, can he survive five stars? | tw_3444565267
+- 2026-12-12 22:00 ET | caseoh_ | none | CaseOh, who said he can't aim? | tw_1440791121
