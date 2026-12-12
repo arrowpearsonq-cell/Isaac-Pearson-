@@ -108,3 +108,7 @@
 - 2026-12-11 18:00 ET | xqc | none | xQc, did he really just steal that? | tw_4181449163
 - 2026-12-11 20:00 ET | ishowspeed | none | IShowSpeed, is this Fast and Furious? | tw_1435785998
 - 2026-12-11 22:00 ET | ohnepixel | none | ohnePixel, can he escape the bank cops? | tw_2763401381
+- 2026-12-12 12:00 ET | xqc | none | xQc, did this NPC just clap back? | tw_2431523148
+- 2026-12-12 14:00 ET | ohnepixel | none | ohnePixel, why are they climbing that? | tw_2535675833
+- 2026-12-12 16:00 ET | ishowspeed | none | IShowSpeed, why is Jason acting like this? | tw_3234431668
+- 2026-12-12 18:00 ET | kaicenat | none | Kai Cenat, what did he just see? | tw_2039611318
