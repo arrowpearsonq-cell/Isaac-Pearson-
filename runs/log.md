@@ -114,3 +114,7 @@
 - 2026-12-12 18:00 ET | kaicenat | none | Kai Cenat, what did he just see? | tw_2039611318
 - 2026-12-12 20:00 ET | kaicenat | none | Kai Cenat, can he survive five stars? | tw_3444565267
 - 2026-12-12 22:00 ET | caseoh_ | none | CaseOh, who said he can't aim? | tw_1440791121
+- 2026-12-13 12:00 ET | ohnepixel | none | ohnePixel, why is grandma chasing him? | tw_3438717531
+- 2026-12-13 14:00 ET | caseoh_ | none | CaseOh, who is SWAT hunting here? (Part 1) | tw_2497685573
+- 2026-12-13 16:00 ET | caseoh_ | none | CaseOh, what happened to Kyle? (Part 2) | tw_2497685573
+- 2026-12-13 18:00 ET | ohnepixel | none | ohnePixel, can he thread these towers? | tw_1233677195
