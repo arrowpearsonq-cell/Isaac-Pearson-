@@ -123,3 +123,5 @@
 - 2026-12-14 14:00 ET | ishowspeed | none | IShowSpeed, why is he saying sorry? | tw_1831183018
 - 2026-12-14 16:00 ET | caseoh_ | none | CaseOh, how did this crash happen? | tw_3012948231
 - 2026-12-14 18:00 ET | caseoh_ | none | CaseOh, did he just call it? | tw_511986265
+- 2026-12-14 20:00 ET | xqc | none | xQc, why did she do that? | tw_4085532739
+- 2026-12-14 22:00 ET | caseoh_ | none | CaseOh, who just slammed the brakes? | tw_339525772
