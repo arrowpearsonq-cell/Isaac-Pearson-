@@ -119,3 +119,7 @@
 - 2026-12-13 16:00 ET | caseoh_ | none | CaseOh, what happened to Kyle? (Part 2) | tw_2497685573
 - 2026-12-13 18:00 ET | ohnepixel | none | ohnePixel, can he thread these towers? | tw_1233677195
 - 2026-12-13 22:00 ET | caseoh_ | none | CaseOh, how did this plane even survive? | tw_320451500
+- 2026-12-14 12:00 ET | caseoh_ | none | CaseOh, why does this snake matter? | tw_1759444226
+- 2026-12-14 14:00 ET | ishowspeed | none | IShowSpeed, why is he saying sorry? | tw_1831183018
+- 2026-12-14 16:00 ET | caseoh_ | none | CaseOh, how did this crash happen? | tw_3012948231
+- 2026-12-14 18:00 ET | caseoh_ | none | CaseOh, did he just call it? | tw_511986265
