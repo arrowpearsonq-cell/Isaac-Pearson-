@@ -125,3 +125,7 @@
 - 2026-12-14 18:00 ET | caseoh_ | none | CaseOh, did he just call it? | tw_511986265
 - 2026-12-14 20:00 ET | xqc | none | xQc, why did she do that? | tw_4085532739
 - 2026-12-14 22:00 ET | caseoh_ | none | CaseOh, who just slammed the brakes? | tw_339525772
+- 2026-12-15 12:00 ET | ishowspeed | none | IShowSpeed, is KFC really in GTA 6? | tw_176117161
+- 2026-12-15 14:00 ET | ishowspeed | none | IShowSpeed, did GTA 6 just end like this? | tw_4003298054
+- 2026-12-15 16:00 ET | ishowspeed | none | IShowSpeed, who gave him this busted car? | tw_3131683148
+- 2026-12-15 18:00 ET | xqc | none | xQc, who just won for GTA 6? | tw_1846456360
