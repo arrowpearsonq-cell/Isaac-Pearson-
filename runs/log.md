@@ -129,3 +129,5 @@
 - 2026-12-15 14:00 ET | ishowspeed | none | IShowSpeed, did GTA 6 just end like this? | tw_4003298054
 - 2026-12-15 16:00 ET | ishowspeed | none | IShowSpeed, who gave him this busted car? | tw_3131683148
 - 2026-12-15 18:00 ET | xqc | none | xQc, who just won for GTA 6? | tw_1846456360
+- 2026-12-15 20:00 ET | caseoh_ | none | CaseOh, whose scooter did he hit? | tw_64433754
+- 2026-12-15 22:00 ET | caseoh_ | none | CaseOh, how did he cause this? | tw_2636970825
