@@ -135,3 +135,5 @@
 - 2026-12-16 14:00 ET | xqc | none | xQc, what did he rate GTA 6? | tw_1144518442
 - 2026-12-16 16:00 ET | ishowspeed | none | IShowSpeed, why is he carrying that dog? | tw_2739942360
 - 2026-12-16 18:00 ET | caseoh_ | none | CaseOh, what is the bridge game? | tw_4107878524
+- 2026-12-16 20:00 ET | kaicenat | none | Kai Cenat, how many PS5s is that? | tw_1663639607
+- 2026-12-16 22:00 ET | ohnepixel | none | ohnePixel, can he steal this plane? | tw_670196647
