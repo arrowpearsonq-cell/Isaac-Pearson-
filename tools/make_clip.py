@@ -129,7 +129,13 @@ def build_captions(spec, segs, tmp):
     if caps == "auto":  # build 1-3 word chunks from sources/<id>.words.json
         wpath = os.path.splitext(spec["source"])[0] + ".words.json"
         words = json.load(open(wpath)) if os.path.exists(wpath) else []
-        caps, chunk = [], []
+        caps, chunk, merged = [], [], []
+        for w in words:  # whisper splits decimals ("9", ".1"); glue them back
+            if merged and _re.match(r"^\s*[.,]\d", w[2]):
+                merged[-1] = [merged[-1][0], w[1], merged[-1][2].rstrip() + w[2].strip()]
+            else:
+                merged.append(list(w))
+        words = merged
         for w in words:
             chunk.append(w)
             if len(chunk) == 3 or w[2][-1:] in ".,!?" or len(" ".join(c[2] for c in chunk)) > 14:
