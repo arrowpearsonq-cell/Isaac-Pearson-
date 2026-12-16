@@ -131,3 +131,7 @@
 - 2026-12-15 18:00 ET | xqc | none | xQc, who just won for GTA 6? | tw_1846456360
 - 2026-12-15 20:00 ET | caseoh_ | none | CaseOh, whose scooter did he hit? | tw_64433754
 - 2026-12-15 22:00 ET | caseoh_ | none | CaseOh, how did he cause this? | tw_2636970825
+- 2026-12-16 12:00 ET | caseoh_ | none | CaseOh, what made him this mad? | tw_1465370339
+- 2026-12-16 14:00 ET | xqc | none | xQc, what did he rate GTA 6? | tw_1144518442
+- 2026-12-16 16:00 ET | ishowspeed | none | IShowSpeed, why is he carrying that dog? | tw_2739942360
+- 2026-12-16 18:00 ET | caseoh_ | none | CaseOh, what is the bridge game? | tw_4107878524
