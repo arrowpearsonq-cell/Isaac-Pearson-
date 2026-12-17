@@ -141,3 +141,5 @@
 - 2026-12-17 14:00 ET | kaicenat | none | Kai Cenat, why did his van flip? (Part 1) | tw_3150132383
 - 2026-12-17 16:00 ET | kaicenat | none | Kai Cenat, do cops get him? (Part 2) | tw_3150132383
 - 2026-12-17 18:00 ET | ishowspeed | none | IShowSpeed, what just blew up outside? | tw_3407434778
+- 2026-12-17 20:00 ET | caseoh_ | none | CaseOh, GTA 6 won Game of the Year? | tw_1428157162
+- 2026-12-17 22:00 ET | ishowspeed | none | IShowSpeed, why is the crew fleeing by helicopter? | tw_180997598
