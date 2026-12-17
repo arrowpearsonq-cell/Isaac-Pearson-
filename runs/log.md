@@ -137,3 +137,7 @@
 - 2026-12-16 18:00 ET | caseoh_ | none | CaseOh, what is the bridge game? | tw_4107878524
 - 2026-12-16 20:00 ET | kaicenat | none | Kai Cenat, how many PS5s is that? | tw_1663639607
 - 2026-12-16 22:00 ET | ohnepixel | none | ohnePixel, can he steal this plane? | tw_670196647
+- 2026-12-17 12:00 ET | ohnepixel | none | ohnePixel, why is he driving backwards? | tw_1254254921
+- 2026-12-17 14:00 ET | kaicenat | none | Kai Cenat, why did his van flip? (Part 1) | tw_3150132383
+- 2026-12-17 16:00 ET | kaicenat | none | Kai Cenat, do cops get him? (Part 2) | tw_3150132383
+- 2026-12-17 18:00 ET | ishowspeed | none | IShowSpeed, what just blew up outside? | tw_3407434778
