@@ -23,3 +23,4 @@
 - 2026-12-15 | trending: yes | ~4 weeks post-launch, GTA VI still tracked as a top Twitch category (no sign of leaving top 10); no paid GTA 6 campaign funded (Boeshi/ClipUp paused); 24h big-name GTA clips thin (mostly non-GTA), used 7d: Speed/xQc
 - 2026-12-16 | trending: yes | ~4 weeks post-launch, no reports of GTA VI leaving Twitch's top 10 (live rank not confirmed); Content Rewards article lists 31 open GTA 6 campaigns, none confirmed joined+funded for us; 24h big-name GTA clips missing, used 7d/30d: CaseOh/xQc/Speed
 - 2026-12-17 | trending: yes | ~4 weeks post-launch, launch trackers still cover GTA VI (live Twitch rank not confirmed); no joined GTA 6 campaign funded; 24h big-name GTA clips missing, used 30d car/police clips
+- 2026-12-18 | trending: yes | ~4 weeks post-launch, GTA VI still covered by Twitch trackers (live rank not confirmed); no joined GTA 6 campaign funded; 24h GTA clips from big names near-absent, used 7d unused clips

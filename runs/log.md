@@ -143,3 +143,7 @@
 - 2026-12-17 18:00 ET | ishowspeed | none | IShowSpeed, what just blew up outside? | tw_3407434778
 - 2026-12-17 20:00 ET | caseoh_ | none | CaseOh, GTA 6 won Game of the Year? | tw_1428157162
 - 2026-12-17 22:00 ET | ishowspeed | none | IShowSpeed, why is the crew fleeing by helicopter? | tw_180997598
+- 2026-12-18 12:00 ET | kaicenat | none | Kai Cenat, what car does a heist need? | tw_3776285821
+- 2026-12-18 14:00 ET | caseoh_ | none | CaseOh, what just destroyed his plane? | tw_3467582778
+- 2026-12-18 16:00 ET | kaicenat | none | Kai Cenat, is Speed really stalling him? | tw_533549780
+- 2026-12-18 18:00 ET | ishowspeed | none | IShowSpeed, can they all escape together? | tw_1469422493
