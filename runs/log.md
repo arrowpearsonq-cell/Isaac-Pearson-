@@ -153,3 +153,5 @@
 - 2026-12-19 14:00 ET | kaicenat | none | Kai Cenat, did he just crash that? | tw_3792347180
 - 2026-12-19 16:00 ET | ishowspeed | none | IShowSpeed, did he really steal this truck? | tw_4171036202
 - 2026-12-19 18:00 ET | ohnepixel | none | ohnePixel, can he win this standoff? | tw_2618260710
+- 2026-12-19 20:00 ET | kaicenat | none | Kai Cenat, who just won against Speed? | tw_645272416
+- 2026-12-19 22:00 ET | caseoh_ | none | CaseOh, did he just pay for Taco Classico? | tw_3862890567
