@@ -149,3 +149,7 @@
 - 2026-12-18 18:00 ET | ishowspeed | none | IShowSpeed, can they all escape together? | tw_1469422493
 - 2026-12-18 20:00 ET | ishowspeed | none | IShowSpeed, why is he chasing a scooter? | tw_114659135
 - 2026-12-18 22:00 ET | xqc | none | xQc, can he pull off this GTA 6 deal? | tw_579159769
+- 2026-12-19 12:00 ET | ishowspeed | none | IShowSpeed, what is that light in the sky? | tw_1213312139
+- 2026-12-19 14:00 ET | kaicenat | none | Kai Cenat, did he just crash that? | tw_3792347180
+- 2026-12-19 16:00 ET | ishowspeed | none | IShowSpeed, did he really steal this truck? | tw_4171036202
+- 2026-12-19 18:00 ET | ohnepixel | none | ohnePixel, can he win this standoff? | tw_2618260710
