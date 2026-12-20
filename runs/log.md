@@ -159,3 +159,5 @@
 - 2026-12-20 14:00 ET | xqc | none | xQc, is this the Bonnie and Clyde ending? | tw_583750735
 - 2026-12-20 16:00 ET | caseoh_ | none | CaseOh, can this driveway get any worse? | tw_3264465418
 - 2026-12-20 18:00 ET | caseoh_ | none | CaseOh, who is this green guy? | tw_2448407006
+- 2026-12-20 20:00 ET | kaicenat | none | Kai Cenat, did he see this coming? | tw_3892653504
+- 2026-12-20 22:00 ET | xqc | none | xQc, did he just lose 2.5 hours? | tw_2137808136
