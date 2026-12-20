@@ -155,3 +155,7 @@
 - 2026-12-19 18:00 ET | ohnepixel | none | ohnePixel, can he win this standoff? | tw_2618260710
 - 2026-12-19 20:00 ET | kaicenat | none | Kai Cenat, who just won against Speed? | tw_645272416
 - 2026-12-19 22:00 ET | caseoh_ | none | CaseOh, did he just pay for Taco Classico? | tw_3862890567
+- 2026-12-20 12:00 ET | kaicenat | none | Kai Cenat, who's he begging to come out? | tw_2620725633
+- 2026-12-20 14:00 ET | xqc | none | xQc, is this the Bonnie and Clyde ending? | tw_583750735
+- 2026-12-20 16:00 ET | caseoh_ | none | CaseOh, can this driveway get any worse? | tw_3264465418
+- 2026-12-20 18:00 ET | caseoh_ | none | CaseOh, who is this green guy? | tw_2448407006
