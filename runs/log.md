@@ -165,3 +165,5 @@
 - 2026-12-21 14:00 ET | summit1g | none | summit1g, can he really make this? | tw_1912647843
 - 2026-12-21 16:00 ET | ohnepixel | none | ohnePixel, is his supercar stuck for good? | tw_1979660778
 - 2026-12-21 18:00 ET | ishowspeed | none | IShowSpeed, who stole his car mid-swim? | tw_2216949865
+- 2026-12-21 20:00 ET | ishowspeed | none | IShowSpeed, who stiffed Brian on the rent? | tw_2565691874
+- 2026-12-21 22:00 ET | caseoh_ | none | CaseOh, who is about to blow this up? | tw_2642106733
