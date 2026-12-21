@@ -161,3 +161,7 @@
 - 2026-12-20 18:00 ET | caseoh_ | none | CaseOh, who is this green guy? | tw_2448407006
 - 2026-12-20 20:00 ET | kaicenat | none | Kai Cenat, did he see this coming? | tw_3892653504
 - 2026-12-20 22:00 ET | xqc | none | xQc, did he just lose 2.5 hours? | tw_2137808136
+- 2026-12-21 12:00 ET | ishowspeed | none | IShowSpeed, can a scooter escape the cops? | tw_2022236620
+- 2026-12-21 14:00 ET | summit1g | none | summit1g, can he really make this? | tw_1912647843
+- 2026-12-21 16:00 ET | ohnepixel | none | ohnePixel, is his supercar stuck for good? | tw_1979660778
+- 2026-12-21 18:00 ET | ishowspeed | none | IShowSpeed, who stole his car mid-swim? | tw_2216949865

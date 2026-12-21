@@ -26,3 +26,4 @@
 - 2026-12-18 | trending: yes | ~4 weeks post-launch, GTA VI still covered by Twitch trackers (live rank not confirmed); no joined GTA 6 campaign funded; 24h GTA clips from big names near-absent, used 7d unused clips
 - 2026-12-19 | trending: yes | ~4.5 weeks post-launch, GTA VI still tracked as a top Twitch category (live rank not confirmed); no joined GTA 6 campaign funded; 24h/7d big-name GTA clips near-absent (Kai/xQc streams were Avengers/anime), used 30d unused clips
 - 2026-12-20 | trending: yes | ~4.5 weeks post-launch, GTA VI still tracked by Twitch trackers (live rank not confirmed); no joined GTA 6 campaign funded; 24h/7d big-name GTA clips near-absent, used 30d unused ending/scene clips
+- 2026-12-21 | trending: yes | ~4.5 weeks post-launch, GTA VI still tracked as a top Twitch category (live rank not confirmed); no joined GTA 6 campaign funded (Content Rewards article: Boeshi closed/paused); 24h big-name GTA clips near-absent, used unused 7d/30d clips
