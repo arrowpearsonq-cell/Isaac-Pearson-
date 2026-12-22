@@ -167,3 +167,7 @@
 - 2026-12-21 18:00 ET | ishowspeed | none | IShowSpeed, who stole his car mid-swim? | tw_2216949865
 - 2026-12-21 20:00 ET | ishowspeed | none | IShowSpeed, who stiffed Brian on the rent? | tw_2565691874
 - 2026-12-21 22:00 ET | caseoh_ | none | CaseOh, who is about to blow this up? | tw_2642106733
+- 2026-12-22 12:00 ET | ohnepixel | none | ohnePixel, can he stop this getaway? | tw_2900369511
+- 2026-12-22 14:00 ET | ishowspeed | none | IShowSpeed, did he just lose his save? | tw_1663693582
+- 2026-12-22 16:00 ET | kaicenat | none | Kai Cenat, will this armored truck heist work? | tw_2371335336
+- 2026-12-22 18:00 ET | kaicenat | none | Kai Cenat, how long can he survive six stars? | tw_1152651283
