@@ -171,3 +171,5 @@
 - 2026-12-22 14:00 ET | ishowspeed | none | IShowSpeed, did he just lose his save? | tw_1663693582
 - 2026-12-22 16:00 ET | kaicenat | none | Kai Cenat, will this armored truck heist work? | tw_2371335336
 - 2026-12-22 18:00 ET | kaicenat | none | Kai Cenat, how long can he survive six stars? | tw_1152651283
+- 2026-12-22 20:00 ET | xqc | none | xQc, how does this ending hit? | tw_3409743649
+- 2026-12-22 22:00 ET | ohnepixel | none | ohnePixel, did Jason and Lucia link up? | tw_1435192844
