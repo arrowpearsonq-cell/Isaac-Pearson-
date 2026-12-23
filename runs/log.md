@@ -173,3 +173,5 @@
 - 2026-12-22 18:00 ET | kaicenat | none | Kai Cenat, how long can he survive six stars? | tw_1152651283
 - 2026-12-22 20:00 ET | xqc | none | xQc, how does this ending hit? | tw_3409743649
 - 2026-12-22 22:00 ET | ohnepixel | none | ohnePixel, did Jason and Lucia link up? | tw_1435192844
+- 2026-12-23 12:00 ET | ohnepixel | none | ohnePixel, did he mistake a Porsche for GTA? | tw_2471860218
+- 2026-12-23 14:00 ET | ohnepixel | none | ohnePixel, is GTA 6 really a masterpiece? | tw_1517817762
