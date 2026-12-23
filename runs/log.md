@@ -175,3 +175,5 @@
 - 2026-12-22 22:00 ET | ohnepixel | none | ohnePixel, did Jason and Lucia link up? | tw_1435192844
 - 2026-12-23 12:00 ET | ohnepixel | none | ohnePixel, did he mistake a Porsche for GTA? | tw_2471860218
 - 2026-12-23 14:00 ET | ohnepixel | none | ohnePixel, is GTA 6 really a masterpiece? | tw_1517817762
+- 2026-12-23 20:00 ET | ishowspeed | none | IShowSpeed, who is the gunman behind them? | tw_2730629782
+- 2026-12-23 22:00 ET | ishowspeed | none | IShowSpeed, can they outrun the cops? | tw_1295551052
