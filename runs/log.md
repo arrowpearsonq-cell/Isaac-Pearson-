@@ -177,3 +177,7 @@
 - 2026-12-23 14:00 ET | ohnepixel | none | ohnePixel, is GTA 6 really a masterpiece? | tw_1517817762
 - 2026-12-23 20:00 ET | ishowspeed | none | IShowSpeed, who is the gunman behind them? | tw_2730629782
 - 2026-12-23 22:00 ET | ishowspeed | none | IShowSpeed, can they outrun the cops? | tw_1295551052
+- 2026-12-24 12:00 ET | ohnepixel | none | ohnePixel, can he shake the cops? | tw_480878814
+- 2026-12-24 14:00 ET | caseoh_ | none | CaseOh, who is Peggy chasing him? | tw_3258203777
+- 2026-12-24 16:00 ET | ishowspeed | none | IShowSpeed, can this bank heist work? | tw_1318791094
+- 2026-12-24 18:00 ET | caseoh_ | none | CaseOh, why is she hugging him? | tw_3946842554
