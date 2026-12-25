@@ -30,3 +30,4 @@
 - 2026-12-22 | trending: yes | ~4.5 weeks post-launch, GTA VI still tracked as a top Twitch category (live rank not confirmed); no joined GTA 6 campaign funded; 24h/7d big-name GTA clips absent, used unused 30d clips
 - 2026-12-23 | trending: yes | ~5 weeks post-launch, streamer trackers still cover GTA VI (live Twitch rank not confirmed); no joined GTA 6 campaign funded; 24h/7d big-name GTA clips absent, 30d pool thin (mostly talk/sexual) so only 2 morning clips posted
 - 2026-12-24 | trending: yes | ~5 weeks post-launch, GTA VI still tracked by Twitch trackers (live rank not confirmed); no joined GTA 6 campaign funded; 24h big-name GTA clips absent (non-GTA/sexual), used unused 7d/30d clips
+- 2026-12-25 | trending: yes | ~5 weeks post-launch, GTA VI still tracked by Twitch trackers (live rank not confirmed); no joined GTA 6 campaign funded; 24h/7d/30d big-name GTA clips all unusable (sexual/non-GTA/talk), 0 clean clips so nothing scheduled
