@@ -181,3 +181,7 @@
 - 2026-12-24 14:00 ET | caseoh_ | none | CaseOh, who is Peggy chasing him? | tw_3258203777
 - 2026-12-24 16:00 ET | ishowspeed | none | IShowSpeed, can this bank heist work? | tw_1318791094
 - 2026-12-24 18:00 ET | caseoh_ | none | CaseOh, why is she hugging him? | tw_3946842554
+- 2026-12-27 12:00 ET | xqc | none | xQc, would he save humans or robots? | tw_1569160622
+- 2026-12-27 14:00 ET | kaicenat | none | Kai Cenat, why is he buying all the candy? | tw_4277463163
+- 2026-12-27 16:00 ET | caseoh_ | none | CaseOh, how did he not see this coming? | tw_3229058753
+- 2026-12-27 18:00 ET | kaicenat | none | Kai Cenat, did he really break the bike? | tw_1981132797
