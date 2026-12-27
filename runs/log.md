@@ -185,3 +185,5 @@
 - 2026-12-27 14:00 ET | kaicenat | none | Kai Cenat, why is he buying all the candy? | tw_4277463163
 - 2026-12-27 16:00 ET | caseoh_ | none | CaseOh, how did he not see this coming? | tw_3229058753
 - 2026-12-27 18:00 ET | kaicenat | none | Kai Cenat, did he really break the bike? | tw_1981132797
+- 2026-12-27 20:00 ET | jynxzi | none | Jynxzi, how did he get three kills outside? | tw_579206855
+- 2026-12-27 22:00 ET | fanum | none | Fanum, did Davis really tackle the Grinch? | tw_1268138733
