@@ -190,3 +190,5 @@
 - 2026-12-28 12:00 ET | caseoh_ | none | CaseOh, why is granny stuck in the snow? | tw_342337294
 - 2026-12-28 14:00 ET | jynxzi | none | Jynxzi, what did he just see on the board? | tw_2279959451
 - 2026-12-28 16:00 ET | ishowspeed | none | IShowSpeed, will they really swim for it? | tw_3365180302
+- 2026-12-28 20:00 ET | caseoh_ | none | CaseOh, will the forester catch him? | tw_3434173524
+- 2026-12-28 22:00 ET | kaicenat | none | Kai Cenat, who is he meeting here? | tw_3647732917
