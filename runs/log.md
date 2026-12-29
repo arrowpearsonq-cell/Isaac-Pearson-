@@ -196,3 +196,5 @@
 - 2026-12-29 14:00 ET | caseoh_ | none | CaseOh, why is Santa a monster? | tw_2284868337
 - 2026-12-29 16:00 ET | kaicenat | none | Kai Cenat, what did GTA 6 do to him? | tw_792651077
 - 2026-12-29 18:00 ET | stableronaldo | none | StableRonaldo, why is he the tractor? | tw_563187690
+- 2026-12-29 20:00 ET | caseoh_ | none | CaseOh, why is his fridge screaming at him? | tw_1599025689
+- 2026-12-29 22:00 ET | xqc | none | xQc, did Rockstar really send him this? | tw_3709074509
