@@ -192,3 +192,7 @@
 - 2026-12-28 16:00 ET | ishowspeed | none | IShowSpeed, will they really swim for it? | tw_3365180302
 - 2026-12-28 20:00 ET | caseoh_ | none | CaseOh, will the forester catch him? | tw_3434173524
 - 2026-12-28 22:00 ET | kaicenat | none | Kai Cenat, who is he meeting here? | tw_3647732917
+- 2026-12-29 12:00 ET | ishowspeed | none | IShowSpeed, who is his NPC lookalike? | tw_3012639045
+- 2026-12-29 14:00 ET | caseoh_ | none | CaseOh, why is Santa a monster? | tw_2284868337
+- 2026-12-29 16:00 ET | kaicenat | none | Kai Cenat, what did GTA 6 do to him? | tw_792651077
+- 2026-12-29 18:00 ET | stableronaldo | none | StableRonaldo, why is he the tractor? | tw_563187690
