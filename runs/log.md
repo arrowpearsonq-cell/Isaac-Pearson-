@@ -198,3 +198,7 @@
 - 2026-12-29 18:00 ET | stableronaldo | none | StableRonaldo, why is he the tractor? | tw_563187690
 - 2026-12-29 20:00 ET | caseoh_ | none | CaseOh, why is his fridge screaming at him? | tw_1599025689
 - 2026-12-29 22:00 ET | xqc | none | xQc, did Rockstar really send him this? | tw_3709074509
+- 2026-12-30 12:00 ET | ishowspeed | none | IShowSpeed, what is he seeing in GTA 6? | tw_1065762992
+- 2026-12-30 14:00 ET | ohnepixel | none | ohnePixel, will he survive this GTA 6 bike ride? | tw_1331736847
+- 2026-12-30 16:00 ET | kaicenat | none | Kai Cenat, what just scared him like this? | tw_3238025763
+- 2026-12-30 18:00 ET | ishowspeed | none | IShowSpeed, is that really a spider doll? | tw_2032388190
