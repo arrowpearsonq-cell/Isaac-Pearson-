@@ -202,3 +202,5 @@
 - 2026-12-30 14:00 ET | ohnepixel | none | ohnePixel, will he survive this GTA 6 bike ride? | tw_1331736847
 - 2026-12-30 16:00 ET | kaicenat | none | Kai Cenat, what just scared him like this? | tw_3238025763
 - 2026-12-30 18:00 ET | ishowspeed | none | IShowSpeed, is that really a spider doll? | tw_2032388190
+- 2026-12-30 20:00 ET | ohnepixel | none | ohnePixel, can he escape these GTA 6 cops? | tw_3894324372
+- 2026-12-30 22:00 ET | caseoh_ | none | CaseOh, did he just leave her behind? | tw_2268765488
