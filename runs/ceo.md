@@ -3,3 +3,4 @@
 - 2026-12-29 (7:45 AM run): scheduled 4 clips at 12/2/4/6 PM (Speed GTA 6 lookalike, CaseOh Santa horror, Kai GTA 6 jewelry talk, StableRonaldo non-GTA). Pool thin again; no drafts. IG/TikTok/FB only.
 - 2026-12-30 (7:45 AM run): scheduled 4 clips 12/2/4/6 PM (Speed GTA 6, ohnePixel GTA 6 bike, Kai scared, Speed spider doll). Held back for 5:45 PM run: Kai gun explode (c5_kai_gun) and CaseOh snacks (c6_caseoh_snacks) rendered in run 52755643465. No drafts.
 - 2026-12-31 (7:45 AM run): scheduled only 3 clips 12/2/4 PM (Kai gun explode, CaseOh snacks, Speed life story; all non-GTA). 6 PM left empty: remaining 7d pool was nudity/talk/non-funny. No drafts. Isaac texted.
+- 2026-12-31 (5:45 PM run): scheduled 8 PM StableRonaldo and 10 PM CaseOh (non-GTA funny, 24hr pool thin). 6 PM left empty (7:45 AM run's slot). No drafts.

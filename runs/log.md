@@ -207,3 +207,5 @@
 - 2026-12-31 12:00 ET | kaicenat | none | Kai Cenat, what just exploded in his hands? | tw_239513382
 - 2026-12-31 14:00 ET | caseoh_ | none | CaseOh, how many snacks does he have? | tw_3555540175
 - 2026-12-31 16:00 ET | ishowspeed | none | IShowSpeed, what changed his life forever? | tw_3357859347
+- 2026-12-31 20:00 ET | stableronaldo | none | StableRonaldo, who is he screaming for? | tw_2233355658
+- 2026-12-31 22:00 ET | caseoh_ | none | CaseOh, why is the pizza toss frying him? | tw_1562499411
