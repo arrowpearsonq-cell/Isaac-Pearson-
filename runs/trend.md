@@ -36,3 +36,4 @@
 - 2026-12-28 | trending: yes | ~6 weeks post-launch, GTA VI still tracked by Twitch trackers (live rank not confirmed); no joined GTA 6 campaign funded; 24hr big-name pool near-absent of GTA clips, only Speed ending usable
 - 2026-12-29 | trending: yes | ~6 weeks post-launch, GTA VI still tracked by Twitch trackers (live rank not confirmed); no joined GTA 6 campaign funded; 24hr big-name pool thin (2 GTA 6 clips usable), mixed with big-name funny clips
 - 2026-12-30 | trending: yes | ~6 weeks post-launch, GTA VI still tracked by Twitch trackers (live rank not confirmed); no joined GTA 6 campaign funded; 24hr big-name GTA pool thin (3 low-view GTA 6 clips), mixed with 7d big-name funny clips
+- 2026-12-31 | trending: yes | ~6.5 weeks post-launch, GTA VI still tracked by Twitch trackers (live rank not confirmed; no web searches used); no joined GTA 6 campaign funded; 24hr big-name GTA pool near-empty (5 clips, 1-7 views), used 7d big-name funny clips

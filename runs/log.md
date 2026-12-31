@@ -204,3 +204,6 @@
 - 2026-12-30 18:00 ET | ishowspeed | none | IShowSpeed, is that really a spider doll? | tw_2032388190
 - 2026-12-30 20:00 ET | ohnepixel | none | ohnePixel, can he escape these GTA 6 cops? | tw_3894324372
 - 2026-12-30 22:00 ET | caseoh_ | none | CaseOh, did he just leave her behind? | tw_2268765488
+- 2026-12-31 12:00 ET | kaicenat | none | Kai Cenat, what just exploded in his hands? | tw_239513382
+- 2026-12-31 14:00 ET | caseoh_ | none | CaseOh, how many snacks does he have? | tw_3555540175
+- 2026-12-31 16:00 ET | ishowspeed | none | IShowSpeed, what changed his life forever? | tw_3357859347
