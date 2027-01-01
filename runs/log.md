@@ -209,3 +209,6 @@
 - 2026-12-31 16:00 ET | ishowspeed | none | IShowSpeed, what changed his life forever? | tw_3357859347
 - 2026-12-31 20:00 ET | stableronaldo | none | StableRonaldo, who is he screaming for? | tw_2233355658
 - 2026-12-31 22:00 ET | caseoh_ | none | CaseOh, why is the pizza toss frying him? | tw_1562499411
+- 2027-01-01 12:00 ET | ishowspeed | none | IShowSpeed, what's his cure for leg cramps? | tw_665158406
+- 2027-01-01 14:00 ET | caseoh_ | none | CaseOh, who was hiding in that bathroom? | tw_2139932203
+- 2027-01-01 16:00 ET | stableronaldo | none | StableRonaldo, is he really making a portal? | tw_3780081249
