@@ -212,3 +212,5 @@
 - 2027-01-01 12:00 ET | ishowspeed | none | IShowSpeed, what's his cure for leg cramps? | tw_665158406
 - 2027-01-01 14:00 ET | caseoh_ | none | CaseOh, who was hiding in that bathroom? | tw_2139932203
 - 2027-01-01 16:00 ET | stableronaldo | none | StableRonaldo, is he really making a portal? | tw_3780081249
+- 2027-01-01 20:00 ET | caseoh_ | none | CaseOh, what did the announcer call him? | tw_1291885294
+- 2027-01-01 22:00 ET | ishowspeed | none | IShowSpeed, is that his GTA 6 twin? | tw_874957441
