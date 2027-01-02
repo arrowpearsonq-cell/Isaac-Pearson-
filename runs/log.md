@@ -214,3 +214,5 @@
 - 2027-01-01 16:00 ET | stableronaldo | none | StableRonaldo, is he really making a portal? | tw_3780081249
 - 2027-01-01 20:00 ET | caseoh_ | none | CaseOh, what did the announcer call him? | tw_1291885294
 - 2027-01-01 22:00 ET | ishowspeed | none | IShowSpeed, is that his GTA 6 twin? | tw_874957441
+- 2027-01-02 12:00 ET | ishowspeed | none | IShowSpeed, who is that behind him? | tw_3875361449
+- 2027-01-02 14:00 ET | kaicenat | none | Kai Cenat, is this real or GTA 6? | tw_3794046886

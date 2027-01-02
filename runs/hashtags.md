@@ -38,3 +38,4 @@
 - 2026-12-30 | #gta6 #gta6gameplay #gtavi #gaming #vicecity (+ #fyp always)
 - 2026-12-31 | #gta6 #gta6gameplay #gtavi #gaming #vicecity (+ #fyp always); non-GTA clips used #gaming #funny #<streamer> #fyp
 - 2027-01-01 | #gta6 #gta6gameplay #gtavi #gaming #vicecity (+ #fyp always); non-GTA clips used #gaming #funny #<streamer> #fyp
+- 2027-01-02 | #gta6 #gtavi #gta6clips #gta6funny (+ #fyp #twitchclips always); non-GTA clips used #gaming #funny #<streamer> #fyp
